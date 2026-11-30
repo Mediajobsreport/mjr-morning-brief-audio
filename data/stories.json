@@ -4542,18 +4542,6 @@
       "published": false
     },
     {
-      "id": "20261130-03",
-      "date": "2026-11-30",
-      "created_at": "2026-11-30T14:08:46.968Z",
-      "text": "Philadelphia’s 102.9 WMGK collected more than 3,000 turkeys during its 25th annual Turkey Drop. The Beasley Media Group station partnered with Acme Markets at 12 locations across Pennsylvania and New Jersey. Donations benefited CityTeam Chester, helping families facing food insecurity enjoy Thanksgiving dinner.",
-      "categories": [
-        "Community Service"
-      ],
-      "words": 45,
-      "seconds": 18,
-      "published": false
-    },
-    {
       "id": "20261130-06",
       "date": "2026-11-30",
       "created_at": "2026-11-30T15:54:56.964Z",
@@ -4563,6 +4551,18 @@
       ],
       "words": 54,
       "seconds": 22,
+      "published": false
+    },
+    {
+      "id": "20261130-03",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T14:08:46.968Z",
+      "text": "Philadelphia’s 102.9 WMGK collected more than 3,000 turkeys during its 25th annual Turkey Drop. The Beasley Media Group station partnered with Acme Markets at 12 locations across Pennsylvania and New Jersey. Donations benefited CityTeam Chester, helping families facing food insecurity enjoy Thanksgiving dinner.",
+      "categories": [
+        "Community Service"
+      ],
+      "words": 45,
+      "seconds": 18,
       "published": false
     },
     {
