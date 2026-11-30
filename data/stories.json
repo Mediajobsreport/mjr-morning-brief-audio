@@ -4500,7 +4500,8 @@
       ],
       "words": 100,
       "seconds": 40,
-      "published": false
+      "published": true,
+      "published_at": "2026-11-30T09:00:32.198Z"
     },
     {
       "id": "20261129-01",
@@ -4512,7 +4513,8 @@
       ],
       "words": 93,
       "seconds": 37,
-      "published": false
+      "published": true,
+      "published_at": "2026-11-30T09:00:32.198Z"
     }
   ]
 }
