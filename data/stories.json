@@ -4564,6 +4564,18 @@
       "words": 49,
       "seconds": 20,
       "published": false
+    },
+    {
+      "id": "20261130-05",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T14:51:11.788Z",
+      "text": "The Jonas Brothers are bringing holiday cheer to Los Angeles December first with a special screening of *A Very Jonas Christmas Movie*, followed by a live recording of their iHeartPodcasts series, *Hey Jonas!* The event takes place at the iHeartRadio Los Angeles Theater, with all ticket proceeds benefiting Toys for Tots. Fans can also win tickets through 104.3 MYfm and 102.7 KIIS FM.",
+      "categories": [
+        "Podcasting"
+      ],
+      "words": 65,
+      "seconds": 26,
+      "published": false
     }
   ]
 }
