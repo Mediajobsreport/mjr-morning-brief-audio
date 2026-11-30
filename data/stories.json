@@ -4625,6 +4625,18 @@
       "words": 49,
       "seconds": 20,
       "published": false
+    },
+    {
+      "id": "20261130-10",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T20:10:03.424Z",
+      "text": "Looking for your next opportunity in media? Today's featured jobs include a Commercial Production Director at 97.1 The Fan in Columbus, Ohio; a Master Control Operator with Kroenke Sports and Entertainment's Altitude Sports in Centennial, Colorado; and a one-year, grant-funded Investigative News Reporter Fellowship with The Columbus Dispatch, focusing on AI-assisted journalism and data-driven reporting.",
+      "categories": [
+        "Featured Jobs"
+      ],
+      "words": 56,
+      "seconds": 22,
+      "published": false
     }
   ]
 }
