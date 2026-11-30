@@ -4542,18 +4542,6 @@
       "updated_at": "2026-11-30T13:50:13.054Z"
     },
     {
-      "id": "20261130-02",
-      "date": "2026-11-30",
-      "created_at": "2026-11-30T13:58:35.478Z",
-      "text": "The 2026 Soul Train Awards celebrated R&B and soul music in Chicago. Tyla won R&B/Soul Song of the Year, while PARTYNEXTDOOR received Spotify's International Artist Award. Chaka Khan was honored for her legendary career, and BET announced a new humanitarian award bearing her name.",
-      "categories": [
-        "Awards & Recognition"
-      ],
-      "words": 47,
-      "seconds": 19,
-      "published": false
-    },
-    {
       "id": "20261130-03",
       "date": "2026-11-30",
       "created_at": "2026-11-30T14:08:46.968Z",
@@ -4563,6 +4551,18 @@
       ],
       "words": 45,
       "seconds": 18,
+      "published": false
+    },
+    {
+      "id": "20261130-02",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T13:58:35.478Z",
+      "text": "The 2026 Soul Train Awards celebrated R&B and soul music in Chicago. Tyla won R&B/Soul Song of the Year, while PARTYNEXTDOOR received Spotify's International Artist Award. Chaka Khan was honored for her legendary career, and BET announced a new humanitarian award bearing her name.",
+      "categories": [
+        "Awards & Recognition"
+      ],
+      "words": 47,
+      "seconds": 19,
       "published": false
     },
     {
