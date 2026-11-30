@@ -4591,24 +4591,24 @@
       "updated_at": "2026-11-30T13:50:13.054Z"
     },
     {
-      "id": "20261130-08",
-      "date": "2026-11-30",
-      "created_at": "2026-11-30T19:44:24.839Z",
-      "text": "Beasley Media Group has named A.J. Punjabi Market Manager of its four-station Charlotte radio cluster. Punjabi brings more than 20 years of broadcast and digital leadership experience, including executive roles with iHeartMedia and Cox Media Group. He succeeds Mac Edwards, who retired in September after 35 years with Beasley.",
-      "categories": [
-        "Radio"
-      ],
-      "words": 50,
-      "seconds": 20,
-      "published": false
-    },
-    {
       "id": "20261130-09",
       "date": "2026-11-30",
       "created_at": "2026-11-30T20:05:37.132Z",
       "text": "IAB Canada has named Jeff Lancaster Interim President, succeeding Sonia Carreno, who is leaving to become CEO of IAB Europe. The organization also elected Bryan Segal as Board Chair, with Ivan Pehar and David Phillips named Vice-Chairs. Lancaster will lead IAB Canada while the board searches for a permanent president.",
       "categories": [
         "Digital Media"
+      ],
+      "words": 50,
+      "seconds": 20,
+      "published": false
+    },
+    {
+      "id": "20261130-08",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T19:44:24.839Z",
+      "text": "Beasley Media Group has named A.J. Punjabi Market Manager of its four-station Charlotte radio cluster. Punjabi brings more than 20 years of broadcast and digital leadership experience, including executive roles with iHeartMedia and Cox Media Group. He succeeds Mac Edwards, who retired in September after 35 years with Beasley.",
+      "categories": [
+        "Radio"
       ],
       "words": 50,
       "seconds": 20,
