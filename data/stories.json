@@ -4527,7 +4527,8 @@
       ],
       "words": 61,
       "seconds": 24,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-07",
@@ -4539,7 +4540,8 @@
       ],
       "words": 57,
       "seconds": 23,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-06",
@@ -4551,7 +4553,8 @@
       ],
       "words": 54,
       "seconds": 22,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-05",
@@ -4563,7 +4566,8 @@
       ],
       "words": 65,
       "seconds": 26,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-09",
@@ -4575,7 +4579,8 @@
       ],
       "words": 50,
       "seconds": 20,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-08",
@@ -4587,7 +4592,8 @@
       ],
       "words": 50,
       "seconds": 20,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-02",
@@ -4599,7 +4605,8 @@
       ],
       "words": 47,
       "seconds": 19,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-01",
@@ -4611,8 +4618,9 @@
       ],
       "words": 45,
       "seconds": 18,
-      "published": false,
-      "updated_at": "2026-11-30T13:50:13.054Z"
+      "published": true,
+      "updated_at": "2026-11-30T13:50:13.054Z",
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-04",
@@ -4624,7 +4632,8 @@
       ],
       "words": 49,
       "seconds": 20,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     },
     {
       "id": "20261130-10",
@@ -4636,7 +4645,8 @@
       ],
       "words": 56,
       "seconds": 22,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-01T09:00:32.282Z"
     }
   ]
 }
