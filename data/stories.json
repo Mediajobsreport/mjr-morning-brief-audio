@@ -4661,18 +4661,6 @@
       "published": false
     },
     {
-      "id": "20261201-02",
-      "date": "2026-12-01",
-      "created_at": "2026-12-02T00:49:14.530Z",
-      "text": "Open Campus has named veteran investigative journalist Gina Smith Associate Editor of its Community College Accountability Project. Smith joins the nonprofit in January, coaching local journalists nationwide and helping develop investigative reporting focused on higher education. She previously led McClatchy’s South Carolina investigative reporting team.",
-      "categories": [
-        "Education"
-      ],
-      "words": 45,
-      "seconds": 18,
-      "published": false
-    },
-    {
       "id": "20261201-04",
       "date": "2026-12-01",
       "created_at": "2026-12-02T01:05:20.903Z",
@@ -4682,6 +4670,18 @@
       ],
       "words": 64,
       "seconds": 26,
+      "published": false
+    },
+    {
+      "id": "20261201-02",
+      "date": "2026-12-01",
+      "created_at": "2026-12-02T00:49:14.530Z",
+      "text": "Open Campus has named veteran investigative journalist Gina Smith Associate Editor of its Community College Accountability Project. Smith joins the nonprofit in January, coaching local journalists nationwide and helping develop investigative reporting focused on higher education. She previously led McClatchy’s South Carolina investigative reporting team.",
+      "categories": [
+        "Education"
+      ],
+      "words": 45,
+      "seconds": 18,
       "published": false
     },
     {
