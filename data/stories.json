@@ -4790,6 +4790,19 @@
       "words": 67,
       "seconds": 27,
       "published": false
+    },
+    {
+      "id": "20261202-05",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T21:11:27.560Z",
+      "text": "The New York Times has named Alex Corrigan Chief Technology Officer, effective December seventh. Corrigan most recently served as Chief Technology Officer at Sirius XM, where he led a global technology team of more than twelve hundred employees across Sirius XM and Pandora. He brings two decades of technology experience in media and entertainment to his new role.",
+      "categories": [
+        "Journalism",
+        "Technology"
+      ],
+      "words": 58,
+      "seconds": 23,
+      "published": false
     }
   ]
 }
