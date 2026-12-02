@@ -4804,6 +4804,18 @@
       "published": false
     },
     {
+      "id": "20261202-07",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T21:23:43.219Z",
+      "text": "iHeartMedia has expanded its multiyear partnership with Mario Lopez. Beginning in January, Lopez and his wife, Courtney, will launch a new national morning radio show and a daily audio and video podcast called The Drop with Mario Lopez. His two existing syndicated radio programs will also continue.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 47,
+      "seconds": 19,
+      "published": false
+    },
+    {
       "id": "20261202-05",
       "date": "2026-12-02",
       "created_at": "2026-12-02T21:11:27.560Z",
@@ -4814,18 +4826,6 @@
       ],
       "words": 58,
       "seconds": 23,
-      "published": false
-    },
-    {
-      "id": "20261202-07",
-      "date": "2026-12-02",
-      "created_at": "2026-12-02T21:23:43.219Z",
-      "text": "iHeartMedia has expanded its multiyear partnership with Mario Lopez. Beginning in January, Lopez and his wife, Courtney, will launch a new national morning radio show and a daily audio and video podcast called The Drop with Mario Lopez. His two existing syndicated radio programs will also continue.",
-      "categories": [
-        "Radio"
-      ],
-      "words": 47,
-      "seconds": 19,
       "published": false
     }
   ]
