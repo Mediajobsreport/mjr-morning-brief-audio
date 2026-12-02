@@ -4792,6 +4792,18 @@
       "published": false
     },
     {
+      "id": "20261202-06",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T21:21:39.452Z",
+      "text": "Nielsen is expanding its Ad Intel artificial intelligence platform to more than 95 global markets. The technology gives advertisers and agencies faster access to competitive advertising spending, creative strategies and emerging market trends. The platform monitors 5.5 million brands and 4.6 million advertisers across 23 media types. Nielsen plans to expand its AI capabilities into individual domestic markets in the coming months.",
+      "categories": [
+        "Advertising"
+      ],
+      "words": 64,
+      "seconds": 26,
+      "published": false
+    },
+    {
       "id": "20261202-05",
       "date": "2026-12-02",
       "created_at": "2026-12-02T21:11:27.560Z",
@@ -4802,18 +4814,6 @@
       ],
       "words": 58,
       "seconds": 23,
-      "published": false
-    },
-    {
-      "id": "20261202-06",
-      "date": "2026-12-02",
-      "created_at": "2026-12-02T21:21:39.452Z",
-      "text": "Nielsen is expanding its Ad Intel artificial intelligence platform to more than 95 global markets. The technology gives advertisers and agencies faster access to competitive advertising spending, creative strategies and emerging market trends. The platform monitors 5.5 million brands and 4.6 million advertisers across 23 media types. Nielsen plans to expand its AI capabilities into individual domestic markets in the coming months.",
-      "categories": [
-        "Advertising"
-      ],
-      "words": 64,
-      "seconds": 26,
       "published": false
     },
     {
