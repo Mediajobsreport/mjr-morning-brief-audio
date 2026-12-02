@@ -4792,18 +4792,6 @@
       "published": false
     },
     {
-      "id": "20261202-02",
-      "date": "2026-12-02",
-      "created_at": "2026-12-02T20:32:54.746Z",
-      "text": "Nexstar Media Group will ring in the new year with its live Coast-to-Coast Countdown 2027 special, airing across more than 100 television stations in 116 markets. Mario Lopez joins the broadcast team, with musical performances from Santana, Marc Anthony, Kenny Loggins, Howard Jones and others. The five-and-a-half-hour celebration begins New Year’s Eve at 10 p.m. Eastern, featuring fireworks and midnight countdowns across four time zones.",
-      "categories": [
-        "Television"
-      ],
-      "words": 66,
-      "seconds": 26,
-      "published": false
-    },
-    {
       "id": "20261202-04",
       "date": "2026-12-02",
       "created_at": "2026-12-02T20:43:53.083Z",
@@ -4813,6 +4801,18 @@
       ],
       "words": 67,
       "seconds": 27,
+      "published": false
+    },
+    {
+      "id": "20261202-02",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T20:32:54.746Z",
+      "text": "Nexstar Media Group will ring in the new year with its live Coast-to-Coast Countdown 2027 special, airing across more than 100 television stations in 116 markets. Mario Lopez joins the broadcast team, with musical performances from Santana, Marc Anthony, Kenny Loggins, Howard Jones and others. The five-and-a-half-hour celebration begins New Year’s Eve at 10 p.m. Eastern, featuring fireworks and midnight countdowns across four time zones.",
+      "categories": [
+        "Television"
+      ],
+      "words": 66,
+      "seconds": 26,
       "published": false
     },
     {
