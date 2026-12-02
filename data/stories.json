@@ -4695,6 +4695,18 @@
       "words": 64,
       "seconds": 26,
       "published": false
+    },
+    {
+      "id": "20261201-05",
+      "date": "2026-12-01",
+      "created_at": "2026-12-02T01:14:05.999Z",
+      "text": "Audacy has named radio veteran Don Parker Brand Manager of Alice 97.3 in San Francisco. Parker will oversee programming, talent, operations and branding. He previously served as iHeartMedia's Senior Vice President of Programming in San Francisco and Program Director of KMEL. Parker says he's excited to lead the iconic Alice brand after competing against the station for more than 15 years.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 62,
+      "seconds": 25,
+      "published": false
     }
   ]
 }
