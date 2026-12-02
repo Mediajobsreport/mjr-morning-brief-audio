@@ -4765,6 +4765,19 @@
       "words": 66,
       "seconds": 26,
       "published": false
+    },
+    {
+      "id": "20261202-03",
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T20:39:37.567Z",
+      "text": "Investigative Reporters and Editors and the University of Florida College of Journalism and Communications have announced two new five-thousand-dollar awards honoring local investigative journalism. The awards recognize journalists who use public records and data to uncover wrongdoing and serve their communities. Nominations open December ninth, with winners recognized at the IRE conference in Phoenix in June.",
+      "categories": [
+        "Journalism",
+        "Education"
+      ],
+      "words": 56,
+      "seconds": 22,
+      "published": false
     }
   ]
 }
