@@ -4661,18 +4661,6 @@
       "published": false
     },
     {
-      "id": "20261201-04",
-      "date": "2026-12-01",
-      "created_at": "2026-12-02T01:05:20.903Z",
-      "text": "Registration is now open for the 2027 N.A.B. Show, taking place April 3rd through the 7th in Las Vegas. This year's event will feature new business matchmaking tools, an expanded TV and Radio headquarters, and more than 500 anticipated educational sessions covering artificial intelligence, broadcasting, streaming and the creator economy. For more information and links to register, visit N-A-B Show dot com.",
-      "categories": [
-        "Other"
-      ],
-      "words": 64,
-      "seconds": 26,
-      "published": false
-    },
-    {
       "id": "20261201-05",
       "date": "2026-12-01",
       "created_at": "2026-12-02T01:14:05.999Z",
@@ -4682,6 +4670,18 @@
       ],
       "words": 62,
       "seconds": 25,
+      "published": false
+    },
+    {
+      "id": "20261201-04",
+      "date": "2026-12-01",
+      "created_at": "2026-12-02T01:05:20.903Z",
+      "text": "Registration is now open for the 2027 N.A.B. Show, taking place April 3rd through the 7th in Las Vegas. This year's event will feature new business matchmaking tools, an expanded TV and Radio headquarters, and more than 500 anticipated educational sessions covering artificial intelligence, broadcasting, streaming and the creator economy. For more information and links to register, visit N-A-B Show dot com.",
+      "categories": [
+        "Other"
+      ],
+      "words": 64,
+      "seconds": 26,
       "published": false
     },
     {
