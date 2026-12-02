@@ -4647,6 +4647,18 @@
       "seconds": 22,
       "published": true,
       "published_at": "2026-12-01T09:00:32.282Z"
+    },
+    {
+      "id": "20261201-01",
+      "date": "2026-12-01",
+      "created_at": "2026-12-02T00:43:01.388Z",
+      "text": "NBCUniversal’s coverage of the 100th Macy’s Thanksgiving Day Parade drew a combined 34.7 million viewers across NBC, Peacock and Telemundo. Saturday’s broadcast attracted 21.5 million viewers, including a record 15.8 million on NBC, making it the most-watched Saturday morning telecast in Nielsen People Meter history. The National Dog Show also reached 13.7 million viewers.",
+      "categories": [
+        "Television"
+      ],
+      "words": 58,
+      "seconds": 23,
+      "published": false
     }
   ]
 }
