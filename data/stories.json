@@ -4752,7 +4752,8 @@
       ],
       "words": 67,
       "seconds": 27,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-06",
@@ -4764,7 +4765,8 @@
       ],
       "words": 64,
       "seconds": 26,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-07",
@@ -4776,7 +4778,8 @@
       ],
       "words": 47,
       "seconds": 19,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-03",
@@ -4789,7 +4792,8 @@
       ],
       "words": 56,
       "seconds": 22,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-04",
@@ -4801,7 +4805,8 @@
       ],
       "words": 67,
       "seconds": 27,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-05",
@@ -4814,7 +4819,8 @@
       ],
       "words": 58,
       "seconds": 23,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-01",
@@ -4826,7 +4832,8 @@
       ],
       "words": 63,
       "seconds": 25,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-02",
@@ -4838,7 +4845,8 @@
       ],
       "words": 66,
       "seconds": 26,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     },
     {
       "id": "20261202-08",
@@ -4850,7 +4858,8 @@
       ],
       "words": 88,
       "seconds": 35,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-03T09:00:32.063Z"
     }
   ]
 }
