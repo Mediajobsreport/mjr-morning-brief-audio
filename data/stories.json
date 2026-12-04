@@ -4993,18 +4993,6 @@
       "published": false
     },
     {
-      "id": "20261204-03",
-      "date": "2026-12-04",
-      "created_at": "2026-12-04T19:16:59.921Z",
-      "text": "The Women Podcasters Awards are ending after three years. Founder Jennifer Henczel says the program, which attracted hundreds of nominees and thousands of votes, can no longer afford to subsidize participation costs. The Women Podcasters Network will continue offering membership resources and training.",
-      "categories": [
-        "Podcasting"
-      ],
-      "words": 43,
-      "seconds": 17,
-      "published": false
-    },
-    {
       "id": "20261204-04",
       "date": "2026-12-04",
       "created_at": "2026-12-04T19:48:13.893Z",
@@ -5014,6 +5002,18 @@
       ],
       "words": 50,
       "seconds": 20,
+      "published": false
+    },
+    {
+      "id": "20261204-03",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T19:16:59.921Z",
+      "text": "The Women Podcasters Awards are ending after three years. Founder Jennifer Henczel says the program, which attracted hundreds of nominees and thousands of votes, can no longer afford to subsidize participation costs. The Women Podcasters Network will continue offering membership resources and training.",
+      "categories": [
+        "Podcasting"
+      ],
+      "words": 43,
+      "seconds": 17,
       "published": false
     },
     {
