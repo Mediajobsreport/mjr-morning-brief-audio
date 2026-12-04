@@ -5003,6 +5003,18 @@
       "words": 43,
       "seconds": 17,
       "published": false
+    },
+    {
+      "id": "20261204-04",
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T19:48:13.893Z",
+      "text": "In employment news, the U.S. Bureau of Labor Statistics reports that layoffs and discharges in the Information sector, which includes broadcasting and publishing, increased 51 percent in October and nearly 95 percent compared with a year earlier. Job openings declined to 81 thousand, while hiring increased to 106 thousand.",
+      "categories": [
+        "Business"
+      ],
+      "words": 50,
+      "seconds": 20,
+      "published": false
     }
   ]
 }
