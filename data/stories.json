@@ -4860,6 +4860,18 @@
       "seconds": 35,
       "published": true,
       "published_at": "2026-12-03T09:00:32.063Z"
+    },
+    {
+      "id": "20261203-01",
+      "date": "2026-12-03",
+      "created_at": "2026-12-04T02:18:31.472Z",
+      "text": "The NAACP and BET have announced that the 58th NAACP Image Awards will air live on BET and CBS on Saturday, February 20th. The annual celebration will recognize outstanding achievements across film, television, music, podcasting, literature and more, honoring the leading voices shaping culture and creativity.",
+      "categories": [
+        "Television"
+      ],
+      "words": 46,
+      "seconds": 18,
+      "published": false
     }
   ]
 }
