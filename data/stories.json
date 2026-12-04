@@ -4887,19 +4887,6 @@
       "published": false
     },
     {
-      "id": "20261203-06",
-      "date": "2026-12-03",
-      "created_at": "2026-12-04T02:47:44.409Z",
-      "text": "Mentoring & Inspiring Women in Radio has selected Townsquare Media Senior Marketing Strategist Amy Mazzarese as its 2027 Digital Mentee. Dara Kalvort, Vice President of Digital Sales and Strategy at StreamGuys, will serve as Digital Lead Mentor. The program helps emerging female leaders develop skills in digital sales, strategy and leadership.",
-      "categories": [
-        "Digital Media"
-      ],
-      "words": 50,
-      "seconds": 20,
-      "published": false,
-      "updated_at": "2026-12-04T02:47:57.092Z"
-    },
-    {
       "id": "20261203-04",
       "date": "2026-12-03",
       "created_at": "2026-12-04T02:35:09.393Z",
@@ -4911,6 +4898,19 @@
       "words": 55,
       "seconds": 22,
       "published": false
+    },
+    {
+      "id": "20261203-06",
+      "date": "2026-12-03",
+      "created_at": "2026-12-04T02:47:44.409Z",
+      "text": "Mentoring & Inspiring Women in Radio has selected Townsquare Media Senior Marketing Strategist Amy Mazzarese as its 2027 Digital Mentee. Dara Kalvort, Vice President of Digital Sales and Strategy at StreamGuys, will serve as Digital Lead Mentor. The program helps emerging female leaders develop skills in digital sales, strategy and leadership.",
+      "categories": [
+        "Digital Media"
+      ],
+      "words": 50,
+      "seconds": 20,
+      "published": false,
+      "updated_at": "2026-12-04T02:47:57.092Z"
     },
     {
       "id": "20261203-02",
