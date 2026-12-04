@@ -4872,6 +4872,18 @@
       "words": 46,
       "seconds": 18,
       "published": false
+    },
+    {
+      "id": "20261203-02",
+      "date": "2026-12-03",
+      "created_at": "2026-12-04T02:22:07.246Z",
+      "text": "GBH has launched a free interactive nuclear security education game with major funding from the Andrew Carnegie Foundation. Developed with Filament Games, the PBS Learning Media experience puts students in the role of a presidential advisor, exploring nuclear disarmament, deterrence and arms control. The game is designed for a 45-minute classroom period and includes teacher resources.",
+      "categories": [
+        "Public Media"
+      ],
+      "words": 56,
+      "seconds": 22,
+      "published": false
     }
   ]
 }
