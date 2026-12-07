@@ -5047,6 +5047,18 @@
       "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
+      "id": "20261207-06",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T14:54:02.701Z",
+      "text": "The Federal Communications Commission has modernized its audible crawl requirements for television broadcasters, allowing stations to use audible text crawls to communicate emergency information equivalent to weather radar maps and other graphics. The National Association of Broadcasters applauded the decision, citing improved regulatory certainty while maintaining accessibility for viewers who are blind or have low vision. The new rules take effect 30 days after publication in the Federal Register.",
+      "categories": [
+        "FCC"
+      ],
+      "words": 69,
+      "seconds": 28,
+      "published": false
+    },
+    {
       "id": "20261207-01",
       "date": "2026-12-07",
       "created_at": "2026-12-07T14:04:21.731Z",
@@ -5057,18 +5069,6 @@
       ],
       "words": 47,
       "seconds": 19,
-      "published": false
-    },
-    {
-      "id": "20261207-06",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07T14:54:02.701Z",
-      "text": "The Federal Communications Commission has modernized its audible crawl requirements for television broadcasters, allowing stations to use audible text crawls to communicate emergency information equivalent to weather radar maps and other graphics. The National Association of Broadcasters applauded the decision, citing improved regulatory certainty while maintaining accessibility for viewers who are blind or have low vision. The new rules take effect 30 days after publication in the Federal Register.",
-      "categories": [
-        "FCC"
-      ],
-      "words": 69,
-      "seconds": 28,
       "published": false
     },
     {
