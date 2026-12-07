@@ -5109,18 +5109,6 @@
       "published": false
     },
     {
-      "id": "20261207-05",
-      "date": "2026-12-07",
-      "created_at": "2026-12-07T14:35:51.363Z",
-      "text": "The Golden Globes announced its 2027 nominees Monday across 28 film, television and podcasting categories. Sylvester Stallone will also receive the prestigious Cecil B. DeMille Award during the Golden Eve primetime special. Nikki Glaser returns to host the Golden Globes January 10 on CBS and Paramount Plus. For the complete list of nominees, visit Media Jobs Report dot com.",
-      "categories": [
-        "Awards & Recognition"
-      ],
-      "words": 59,
-      "seconds": 24,
-      "published": false
-    },
-    {
       "id": "20261207-07",
       "date": "2026-12-07",
       "created_at": "2026-12-07T14:59:37.543Z",
@@ -5130,6 +5118,18 @@
       ],
       "words": 73,
       "seconds": 29,
+      "published": false
+    },
+    {
+      "id": "20261207-05",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T14:35:51.363Z",
+      "text": "The Golden Globes announced its 2027 nominees Monday across 28 film, television and podcasting categories. Sylvester Stallone will also receive the prestigious Cecil B. DeMille Award during the Golden Eve primetime special. Nikki Glaser returns to host the Golden Globes January 10 on CBS and Paramount Plus. For the complete list of nominees, visit Media Jobs Report dot com.",
+      "categories": [
+        "Awards & Recognition"
+      ],
+      "words": 59,
+      "seconds": 24,
       "published": false
     }
   ]
