@@ -79,14 +79,6 @@ def delete(d,sid):
 def move(d,sid,direction):
     a=d["stories"]; i=next((i for i,x in enumerate(a) if x["id"]==sid),None)
     if i is None: raise SystemExit("Story ID not found.")
-    if direction in ("top","bottom"):
-        story_date=a[i].get("date")
-        group=[j for j,x in enumerate(a) if x.get("date")==story_date]
-        target=group[0] if direction=="top" else group[-1]
-        story=a.pop(i)
-        if i < target: target-=1
-        a.insert(target,story)
-        return
     j=i-1 if direction=="up" else i+1
     if 0<=j<len(a): a[i],a[j]=a[j],a[i]
 
@@ -198,14 +190,14 @@ def rebuild(d):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("action",choices=["add","edit","delete","up","down","top","bottom","publish","rebuild"])
+    p.add_argument("action",choices=["add","edit","delete","up","down","publish","rebuild"])
     p.add_argument("--story",default="")
     p.add_argument("--id",default="")
     a=p.parse_args(); d=load()
     if a.action=="add": add(d,a.story)
     elif a.action=="edit": edit(d,a.id,a.story)
     elif a.action=="delete": delete(d,a.id)
-    elif a.action in ("up","down","top","bottom"): move(d,a.id,a.action)
+    elif a.action in ("up","down"): move(d,a.id,a.action)
     elif a.action=="publish": publish(d)
     elif a.action=="rebuild":
         rebuild(d)
