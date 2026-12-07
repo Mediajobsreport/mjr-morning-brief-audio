@@ -5045,6 +5045,19 @@
       "seconds": 21,
       "published": true,
       "published_at": "2026-12-07T09:00:32.312Z"
+    },
+    {
+      "id": "20261207-01",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T14:04:21.731Z",
+      "text": "Stingray has named Jeremy Steinberg President of TuneIn, the streaming audio platform reaching more than 75 million monthly listeners. Steinberg, formerly Chief Revenue Officer at Fandom, will oversee advertising, subscriptions and global growth. He succeeds Rich Stern, who transitions to a Special Advisor role later this month.",
+      "categories": [
+        "Streaming",
+        "Digital Media"
+      ],
+      "words": 47,
+      "seconds": 19,
+      "published": false
     }
   ]
 }
