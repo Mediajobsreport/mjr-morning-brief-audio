@@ -13,13 +13,15 @@ on:
           - delete
           - up
           - down
+          - top
+          - bottom
           - publish
       story:
         description: "Paste Morning Brief story here (for add/edit)"
         required: false
         type: string
       story_id:
-        description: "Story ID (for edit/delete/up/down)"
+        description: "Story ID (for edit/delete/up/down/top/bottom)"
         required: false
         type: string
 
