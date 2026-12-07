@@ -57,6 +57,8 @@ async function load(){
      <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener">Edit</a>
      <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener">↑ Move Up</a>
      <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener">↓ Move Down</a>
+     <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener" onclick="copyId('${esc(s.id)}',this)" title="Copy this story ID, then choose top in the workflow">⇈ Move to Top</a>
+     <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener" onclick="copyId('${esc(s.id)}',this)" title="Copy this story ID, then choose bottom in the workflow">⇊ Move to Bottom</a>
      <a class="btn secondary" href="${WORKFLOW}" target="_blank" rel="noopener">Delete</a>
     </div>
    </article>`).join('');
