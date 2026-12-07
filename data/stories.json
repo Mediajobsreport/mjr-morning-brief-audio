@@ -5082,6 +5082,19 @@
       "words": 67,
       "seconds": 27,
       "published": false
+    },
+    {
+      "id": "20261207-04",
+      "date": "2026-12-07",
+      "created_at": "2026-12-07T14:26:43.204Z",
+      "text": "In media business news, The New York Times Company has agreed to acquire Letterboxd for 330 million dollars. The popular film discovery and review platform boasts 35 million members worldwide. Letterboxd will continue operating independently under its current leadership, with the acquisition expected to close in the first quarter of 2027.",
+      "categories": [
+        "Business",
+        "Journalism"
+      ],
+      "words": 51,
+      "seconds": 20,
+      "published": false
     }
   ]
 }
