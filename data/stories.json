@@ -4978,7 +4978,8 @@
       ],
       "words": 50,
       "seconds": 20,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
       "id": "20261204-01",
@@ -4990,7 +4991,8 @@
       ],
       "words": 55,
       "seconds": 22,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
       "id": "20261204-05",
@@ -5002,7 +5004,8 @@
       ],
       "words": 53,
       "seconds": 21,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
       "id": "20261204-03",
@@ -5014,7 +5017,8 @@
       ],
       "words": 43,
       "seconds": 17,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
       "id": "20261204-02",
@@ -5026,7 +5030,8 @@
       ],
       "words": 57,
       "seconds": 23,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     },
     {
       "id": "20261204-06",
@@ -5038,7 +5043,8 @@
       ],
       "words": 52,
       "seconds": 21,
-      "published": false
+      "published": true,
+      "published_at": "2026-12-07T09:00:32.312Z"
     }
   ]
 }
