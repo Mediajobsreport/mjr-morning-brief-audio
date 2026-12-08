@@ -5275,6 +5275,19 @@
       "words": 69,
       "seconds": 28,
       "published": false
+    },
+    {
+      "id": "20261208-10",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T20:59:23.631Z",
+      "text": "Cumulus Media is expanding its partnership with Eastlan Ratings into four additional markets: Minneapolis, Kansas City, Nashville and Oklahoma City. The agreement brings Eastlan's radio audience measurement services to 10 major Cumulus markets. The company says the expansion supports more comprehensive radio ratings and greater transparency for advertisers. Eastlan measures all stations in a market, regardless of subscription status.",
+      "categories": [
+        "Radio",
+        "Ratings"
+      ],
+      "words": 59,
+      "seconds": 24,
+      "published": false
     }
   ]
 }
