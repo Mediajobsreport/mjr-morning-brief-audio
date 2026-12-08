@@ -5177,6 +5177,19 @@
       "words": 57,
       "seconds": 23,
       "published": false
+    },
+    {
+      "id": "20261208-02",
+      "date": "2026-12-08",
+      "created_at": "2026-12-08T15:13:23.542Z",
+      "text": "Nielsen has unveiled a major restructuring, creating four businesses under a new parent company, Nielsen Co. Karthik Rao will lead the parent company, with Jessica Holscott serving as Chief Operating Officer and Chief Financial Officer. The four businesses include Nielsen, led by Amilcar Perez; DV, formerly DoubleVerify, led by Mark Zagorski; the new AI-focused company Jascent, led by Jared Grusd; and Gracenote, led by Jon Carpenter.\nThe restructuring follows Nielsen's acquisition of DoubleVerify and expands its focus on audience measurement, advertising technology and artificial intelligence.",
+      "categories": [
+        "Research",
+        "Business"
+      ],
+      "words": 85,
+      "seconds": 34,
+      "published": false
     }
   ]
 }
