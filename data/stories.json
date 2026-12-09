@@ -5347,6 +5347,18 @@
       "words": 56,
       "seconds": 22,
       "published": false
+    },
+    {
+      "id": "20261209-04",
+      "date": "2026-12-09",
+      "created_at": "2026-12-09T19:11:44.433Z",
+      "text": "NBC 5 Chicago has named Emmy and Edward R. Murrow Award-winning journalist Diana Gutiérrez as a Reporter, beginning January fourth. A Chicago native, Gutiérrez returns home after nearly six years as an Anchor and Reporter at WISN-TV in Milwaukee. She'll also contribute bilingual reporting to Telemundo Chicago and both stations' digital platforms.",
+      "categories": [
+        "Television"
+      ],
+      "words": 54,
+      "seconds": 22,
+      "published": false
     }
   ]
 }
