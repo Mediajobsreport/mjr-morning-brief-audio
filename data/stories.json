@@ -5429,6 +5429,18 @@
       "seconds": 23,
       "published": false,
       "updated_at": "2026-12-10T21:35:30.200Z"
+    },
+    {
+      "id": "20261210-02",
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T21:41:15.911Z",
+      "text": "Beasley Media Group's Country 102.5 in Boston raised more than $20,000 and collected enough toys to fill a semi-truck during its Acoustic Christmas concert. The December 7 event featured Cole Swindell, Scotty McCreery, Chase Matthew and Jackson Dean. Donations benefited Christmas in the City, helping local children and families experiencing homelessness and poverty.",
+      "categories": [
+        "Community Service"
+      ],
+      "words": 55,
+      "seconds": 22,
+      "published": false
     }
   ]
 }
