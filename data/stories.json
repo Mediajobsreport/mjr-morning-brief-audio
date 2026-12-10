@@ -5422,11 +5422,13 @@
       "created_at": "2026-12-10T21:33:59.854Z",
       "text": "The CMA Foundation has named 227 semifinalists for its 2027 Music Teachers of Excellence Awards. Educators from 40 states and Washington, D.C., are competing for 30 awards that include classroom grants and professional development opportunities. Winners will be announced during Teacher Appreciation Week in May. See the complete list of semifinalists at Media Jobs Report dot com.",
       "categories": [
-        "Music"
+        "Music",
+        "Education"
       ],
       "words": 58,
       "seconds": 23,
-      "published": false
+      "published": false,
+      "updated_at": "2026-12-10T21:35:30.200Z"
     }
   ]
 }
