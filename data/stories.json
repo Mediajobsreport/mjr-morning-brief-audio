@@ -5497,18 +5497,6 @@
       "published_at": "2026-12-11T09:00:32.261Z"
     },
     {
-      "id": "20261211-01",
-      "date": "2026-12-11",
-      "created_at": "2026-12-11T16:51:41.404Z",
-      "text": "Warner Music Group has announced its leadership team for a unified global synchronization division, combining its recorded music and publishing operations under President of Global Sync Ron Broitman. In North America, the leadership team includes Cyndi Goretski, Bryan Bonwell, Jason Klarfeld, Micki Stern, Marc Federman and Danica Bansie. Internationally, Mary Nuñez will oversee U.S. Latin and Latin America, Sanny Lee will lead Asia, Alex Bowers will oversee Europe, the Middle East and Africa, and Andrew Howell will lead the United Kingdom and Ireland. The restructuring is designed to simplify music licensing and expand creative and commercial opportunities for artists and songwriters worldwide.",
-      "categories": [
-        "Music"
-      ],
-      "words": 104,
-      "seconds": 42,
-      "published": false
-    },
-    {
       "id": "20261211-02",
       "date": "2026-12-11",
       "created_at": "2026-12-11T17:10:21.962Z",
@@ -5520,6 +5508,18 @@
       "seconds": 32,
       "published": false,
       "updated_at": "2026-12-11T17:10:35.805Z"
+    },
+    {
+      "id": "20261211-01",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T16:51:41.404Z",
+      "text": "Warner Music Group has announced its leadership team for a unified global synchronization division, combining its recorded music and publishing operations under President of Global Sync Ron Broitman. In North America, the leadership team includes Cyndi Goretski, Bryan Bonwell, Jason Klarfeld, Micki Stern, Marc Federman and Danica Bansie. Internationally, Mary Nuñez will oversee U.S. Latin and Latin America, Sanny Lee will lead Asia, Alex Bowers will oversee Europe, the Middle East and Africa, and Andrew Howell will lead the United Kingdom and Ireland. The restructuring is designed to simplify music licensing and expand creative and commercial opportunities for artists and songwriters worldwide.",
+      "categories": [
+        "Music"
+      ],
+      "words": 104,
+      "seconds": 42,
+      "published": false
     }
   ]
 }
