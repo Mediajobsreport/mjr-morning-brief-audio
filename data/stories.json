@@ -5545,6 +5545,19 @@
       "words": 58,
       "seconds": 23,
       "published": false
+    },
+    {
+      "id": "20261211-05",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T18:23:45.390Z",
+      "text": "TelevisaUnivision has named Juan Pablo Newman its new Chief Executive Officer, effective immediately. Newman, who has served as Chief Financial Officer since 2024, succeeds Daniel Alegre, who is stepping down following a recent family loss. Newman previously led the company's commercial turnaround in Mexico and helped expand its ViX streaming platform. He will now oversee TelevisaUnivision's global television, radio, digital and streaming operations.",
+      "categories": [
+        "Business",
+        "People"
+      ],
+      "words": 63,
+      "seconds": 25,
+      "published": false
     }
   ]
 }
