@@ -5594,6 +5594,18 @@
       "words": 95,
       "seconds": 38,
       "published": false
+    },
+    {
+      "id": "20261211-09",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T19:43:12.598Z",
+      "text": "Nielsen’s latest sports ratings show football dominating the top 10 live sports telecasts. CBS led the week with 25.7 million viewers for its Sunday NFL coverage, followed by NBC’s Sunday Night Football with 20.6 million. The SEC Championship between Georgia and Texas led college football with 15.7 million viewers. See the complete top 25 rankings at Media Jobs Report dot com.",
+      "categories": [
+        "Ratings"
+      ],
+      "words": 64,
+      "seconds": 26,
+      "published": false
     }
   ]
 }
