@@ -5532,6 +5532,19 @@
       "words": 56,
       "seconds": 22,
       "published": false
+    },
+    {
+      "id": "20261211-04",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T18:07:45.157Z",
+      "text": "Open Campus is adding four newsrooms to its Community College Accountability Project. The Colorado Sun, Flatwater Free Press, InvestigateWest and Honolulu Civil Beat will each receive up to 75 thousand dollars to support a year of investigative reporting on community colleges. The initiative, funded by Arnold Ventures, aims to strengthen local journalism and increase accountability in higher education.",
+      "categories": [
+        "Journalism",
+        "Education"
+      ],
+      "words": 58,
+      "seconds": 23,
+      "published": false
     }
   ]
 }
