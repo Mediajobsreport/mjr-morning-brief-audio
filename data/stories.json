@@ -5558,6 +5558,18 @@
       "words": 63,
       "seconds": 25,
       "published": false
+    },
+    {
+      "id": "20261211-06",
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T18:47:19.658Z",
+      "text": "In journalism news, Investigative Reporters and Editors is launching a new 150-thousand-dollar annual prize recognizing investigative reporting that exposes public corruption. The Markoff Family National Prize is part of a one-million-dollar annual journalism awards program involving five national organizations. First place will receive 100 thousand dollars, with inaugural winners honored at the 2027 IRE Conference in Phoenix this June. Submissions are now open.",
+      "categories": [
+        "Journalism"
+      ],
+      "words": 63,
+      "seconds": 25,
+      "published": false
     }
   ]
 }
