@@ -5627,6 +5627,18 @@
       "words": 59,
       "seconds": 24,
       "published": false
+    },
+    {
+      "id": "20261214-02",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14T20:20:47.774Z",
+      "text": "Nielsen has expanded its cross-platform measurement capabilities through a new integration with Microsoft Advertising. The partnership gives advertisers independent audience measurement across Bing, MSN, Microsoft Edge, Outlook and Microsoft Casual Games, helping marketers better understand campaign reach, reduce wasted advertising spending and improve media buying decisions.",
+      "categories": [
+        "Advertising"
+      ],
+      "words": 46,
+      "seconds": 18,
+      "published": false
     }
   ]
 }
