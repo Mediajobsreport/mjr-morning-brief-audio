@@ -5615,6 +5615,18 @@
       "seconds": 38,
       "published": true,
       "published_at": "2026-12-14T09:00:32.411Z"
+    },
+    {
+      "id": "20261214-01",
+      "date": "2026-12-14",
+      "created_at": "2026-12-14T19:25:04.404Z",
+      "text": "Mentoring and Inspiring Women in Radio and the NAB Leadership Foundation have selected Jenny Polzin as the 2027 LAUNCH Mentorship recipient. Polzin, Operations Director for WLGE and WQDC in Wisconsin, will work with Lou Taylor of 4Remotes/4Network Productions to expand her broadcast engineering expertise. Sponsored by Mr. Master, the year-long program supports the advancement of women in radio.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 59,
+      "seconds": 24,
+      "published": false
     }
   ]
 }
