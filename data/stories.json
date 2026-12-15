@@ -5709,6 +5709,18 @@
       "published_at": "2026-12-15T09:00:32.478Z"
     },
     {
+      "id": "20261215-07",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T21:43:05.724Z",
+      "text": "In his latest blog, Brian Wright of Wright Media Group shares 20 surprising Christmas facts you probably didn't know. From the origins of Santa Claus and Rudolph the Red-Nosed Reindeer to the history of Christmas trees, holiday traditions and even Christmas in space, Wright offers some fun and fascinating material to share with your listeners this holiday season. Read more at Media Jobs Report dot com.",
+      "categories": [
+        "Other"
+      ],
+      "words": 66,
+      "seconds": 26,
+      "published": false
+    },
+    {
       "id": "20261215-01",
       "date": "2026-12-15",
       "created_at": "2026-12-15T20:15:43.489Z",
@@ -5778,18 +5790,6 @@
       ],
       "words": 44,
       "seconds": 18,
-      "published": false
-    },
-    {
-      "id": "20261215-07",
-      "date": "2026-12-15",
-      "created_at": "2026-12-15T21:43:05.724Z",
-      "text": "In his latest blog, Brian Wright of Wright Media Group shares 20 surprising Christmas facts you probably didn't know. From the origins of Santa Claus and Rudolph the Red-Nosed Reindeer to the history of Christmas trees, holiday traditions and even Christmas in space, Wright offers some fun and fascinating material to share with your listeners this holiday season. Read more at Media Jobs Report dot com.",
-      "categories": [
-        "Other"
-      ],
-      "words": 66,
-      "seconds": 26,
       "published": false
     }
   ]
