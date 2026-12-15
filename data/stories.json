@@ -5733,18 +5733,6 @@
       "published": false
     },
     {
-      "id": "20261215-02",
-      "date": "2026-12-15",
-      "created_at": "2026-12-15T20:16:09.768Z",
-      "text": "Sinclair has named Todd Ricke Vice President and General Manager of its San Antonio stations, including NBC affiliate W-O-A-I, FOX affiliate K-A-B-B and CW 35. Ricke joined Sinclair in 1999 and most recently oversaw the company's Chattanooga television stations. He is also a United States Air Force veteran.",
-      "categories": [
-        "Television"
-      ],
-      "words": 48,
-      "seconds": 19,
-      "published": false
-    },
-    {
       "id": "20261215-03",
       "date": "2026-12-15",
       "created_at": "2026-12-15T20:16:48.187Z",
@@ -5754,6 +5742,18 @@
       ],
       "words": 56,
       "seconds": 22,
+      "published": false
+    },
+    {
+      "id": "20261215-02",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T20:16:09.768Z",
+      "text": "Sinclair has named Todd Ricke Vice President and General Manager of its San Antonio stations, including NBC affiliate W-O-A-I, FOX affiliate K-A-B-B and CW 35. Ricke joined Sinclair in 1999 and most recently oversaw the company's Chattanooga television stations. He is also a United States Air Force veteran.",
+      "categories": [
+        "Television"
+      ],
+      "words": 48,
+      "seconds": 19,
       "published": false
     },
     {
