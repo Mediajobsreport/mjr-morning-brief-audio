@@ -5707,6 +5707,18 @@
       "seconds": 21,
       "published": true,
       "published_at": "2026-12-15T09:00:32.478Z"
+    },
+    {
+      "id": "20261215-01",
+      "date": "2026-12-15",
+      "created_at": "2026-12-15T20:15:43.489Z",
+      "text": "Quu has promoted veteran radio technology executive Ben Husmann to Vice President of Product. Husmann will oversee product strategy and development, advancing the company's visual radio and in-car advertising technology. Before joining Quu in 2021, he held executive leadership positions with AccuRadio and Emmis Communications.",
+      "categories": [
+        "Technology"
+      ],
+      "words": 45,
+      "seconds": 18,
+      "published": false
     }
   ]
 }
