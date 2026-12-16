@@ -5873,18 +5873,6 @@
       "published": false
     },
     {
-      "id": "20261216-04",
-      "date": "2026-12-16",
-      "created_at": "2026-12-16T20:17:59.934Z",
-      "text": "Triton Digital and Amazon Ads have teamed up to enhance brand safety for podcast advertising. Triton Digital's AI-powered Sounder platform analyzes individual podcast episodes for subject matter, tone and context, helping advertisers make more informed purchasing decisions while expanding advertising opportunities for podcast publishers.",
-      "categories": [
-        "Podcasting"
-      ],
-      "words": 44,
-      "seconds": 18,
-      "published": false
-    },
-    {
       "id": "20261216-05",
       "date": "2026-12-16",
       "created_at": "2026-12-16T20:18:52.773Z",
@@ -5894,6 +5882,18 @@
       ],
       "words": 48,
       "seconds": 19,
+      "published": false
+    },
+    {
+      "id": "20261216-04",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T20:17:59.934Z",
+      "text": "Triton Digital and Amazon Ads have teamed up to enhance brand safety for podcast advertising. Triton Digital's AI-powered Sounder platform analyzes individual podcast episodes for subject matter, tone and context, helping advertisers make more informed purchasing decisions while expanding advertising opportunities for podcast publishers.",
+      "categories": [
+        "Podcasting"
+      ],
+      "words": 44,
+      "seconds": 18,
       "published": false
     }
   ]
