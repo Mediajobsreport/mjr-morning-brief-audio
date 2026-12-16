@@ -5811,6 +5811,18 @@
       "seconds": 34,
       "published": true,
       "published_at": "2026-12-16T09:00:32.653Z"
+    },
+    {
+      "id": "20261216-01",
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T20:15:51.979Z",
+      "text": "NPR and TED have named Dan Harris and Emily Kwong the new co-hosts of *TED Radio Hour*, beginning January first. Harris, a former ABC News anchor and creator of the *10% Happier* podcast, joins Kwong, a founding reporter and co-host of NPR's *Short Wave*. The revamped weekly program will explore science, psychology, culture and big ideas through original reporting and conversations with leading thinkers.",
+      "categories": [
+        "Public Media"
+      ],
+      "words": 64,
+      "seconds": 26,
+      "published": false
     }
   ]
 }
