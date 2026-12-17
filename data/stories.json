@@ -5964,6 +5964,18 @@
       "words": 69,
       "seconds": 28,
       "published": false
+    },
+    {
+      "id": "20261217-05",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17T19:35:11.008Z",
+      "text": "ABC and iHeartMedia celebrated the holidays last night with the 2026 iHeartRadio Jingle Ball television special. Hosted by Ryan Seacrest and Elvis Duran, the two-hour event featured performances by Olivia Rodrigo, Jonas Brothers, Charlie Puth, Hilary Duff, Teddy Swims and more. If you missed last night's broadcast on ABC, the holiday special is now available to stream on Hulu.",
+      "categories": [
+        "Television"
+      ],
+      "words": 59,
+      "seconds": 24,
+      "published": false
     }
   ]
 }
