@@ -5976,6 +5976,18 @@
       "words": 59,
       "seconds": 24,
       "published": false
+    },
+    {
+      "id": "20261217-06",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17T19:51:44.065Z",
+      "text": "Radio Coach Todd Stach has relocated his free AI TODD coaching tool to Beyond615.com following a change to ChatGPT that made the original version inaccessible. Developed from more than 100 of his coaching articles, the tool helps radio personalities improve their on-air performance and connect with listeners. Stach says AI TODD is designed to develop broadcasters, not replace them.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 60,
+      "seconds": 24,
+      "published": false
     }
   ]
 }
