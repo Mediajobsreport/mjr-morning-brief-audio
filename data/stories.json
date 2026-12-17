@@ -5928,6 +5928,18 @@
       "words": 66,
       "seconds": 26,
       "published": false
+    },
+    {
+      "id": "20261217-02",
+      "date": "2026-12-17",
+      "created_at": "2026-12-17T19:04:34.421Z",
+      "text": "Nearly seven in ten Americans now turn to streaming services first when looking for entertainment, according to new research from SSRS. Among adults ages 18 to 34, that number climbs to 82 percent, while Netflix ranks as the top individual streaming choice across all age groups. The findings come as major sports events increasingly shift toward subscription streaming, raising questions about the future of traditional television.",
+      "categories": [
+        "Research"
+      ],
+      "words": 66,
+      "seconds": 26,
+      "published": false
     }
   ]
 }
