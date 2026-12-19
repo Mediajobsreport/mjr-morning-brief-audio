@@ -6033,6 +6033,18 @@
       "seconds": 32,
       "published": true,
       "published_at": "2026-12-18T09:00:32.251Z"
+    },
+    {
+      "id": "20261219-01",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T14:53:39.912Z",
+      "text": "Nexstar Media Group has named Quinn Pacini Vice President and General Manager of its Lansing, Michigan, broadcast and digital operations. Pacini will oversee CBS affiliate WLNS and operational agreements for the market’s ABC and CW stations. He joins Nexstar from Scripps Sports, bringing more than 15 years of media industry experience.",
+      "categories": [
+        "Television"
+      ],
+      "words": 51,
+      "seconds": 20,
+      "published": false
     }
   ]
 }
