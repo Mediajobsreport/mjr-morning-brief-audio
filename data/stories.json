@@ -6083,18 +6083,6 @@
       "published": false
     },
     {
-      "id": "20261219-05",
-      "date": "2026-12-19",
-      "created_at": "2026-12-19T15:40:04.516Z",
-      "text": "Beasley Media Group’s Kicks 99 in Augusta, Georgia, helped brighten Christmas for five local families through its annual Christmas Wish initiative. Each family received one thousand dollars and a wagon filled with toys, thanks to the station and its community partners.",
-      "categories": [
-        "Community Service"
-      ],
-      "words": 41,
-      "seconds": 16,
-      "published": false
-    },
-    {
       "id": "20261219-06",
       "date": "2026-12-19",
       "created_at": "2026-12-19T15:46:36.456Z",
@@ -6104,6 +6092,18 @@
       ],
       "words": 46,
       "seconds": 18,
+      "published": false
+    },
+    {
+      "id": "20261219-05",
+      "date": "2026-12-19",
+      "created_at": "2026-12-19T15:40:04.516Z",
+      "text": "Beasley Media Group’s Kicks 99 in Augusta, Georgia, helped brighten Christmas for five local families through its annual Christmas Wish initiative. Each family received one thousand dollars and a wagon filled with toys, thanks to the station and its community partners.",
+      "categories": [
+        "Community Service"
+      ],
+      "words": 41,
+      "seconds": 16,
       "published": false
     }
   ]
