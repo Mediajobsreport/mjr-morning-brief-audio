@@ -6035,6 +6035,18 @@
       "published_at": "2026-12-18T09:00:32.251Z"
     },
     {
+      "id": "20261219-08",
+      "date": "2026-12-19",
+      "created_at": "2026-12-20T01:06:30.239Z",
+      "text": "Comrex has issued an urgent cybersecurity alert following a malware attack targeting its broadcast audio codecs. The company is urging broadcast engineers to immediately update affected ACCESS and BRIC-Link devices, change compromised passwords and review network security. A firmware fix for FieldLink is still pending. Read more at Media Jobs Report dot com.",
+      "categories": [
+        "Technology"
+      ],
+      "words": 53,
+      "seconds": 21,
+      "published": false
+    },
+    {
       "id": "20261219-01",
       "date": "2026-12-19",
       "created_at": "2026-12-19T14:53:39.912Z",
@@ -6116,18 +6128,6 @@
       ],
       "words": 58,
       "seconds": 23,
-      "published": false
-    },
-    {
-      "id": "20261219-08",
-      "date": "2026-12-19",
-      "created_at": "2026-12-20T01:06:30.239Z",
-      "text": "Comrex has issued an urgent cybersecurity alert following a malware attack targeting its broadcast audio codecs. The company is urging broadcast engineers to immediately update affected ACCESS and BRIC-Link devices, change compromised passwords and review network security. A firmware fix for FieldLink is still pending. Read more at Media Jobs Report dot com.",
-      "categories": [
-        "Technology"
-      ],
-      "words": 53,
-      "seconds": 21,
       "published": false
     }
   ]
