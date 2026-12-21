@@ -6185,6 +6185,18 @@
       "words": 57,
       "seconds": 23,
       "published": false
+    },
+    {
+      "id": "20261221-05",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T18:52:58.745Z",
+      "text": "San Antonio’s News Talk 550 KTSA and FM 107.1 celebrated its 28th annual Wrappin’ with Jack holiday campaign. Led by longtime Talk Show Host Jack Riccardi, the initiative brings together listeners, sponsors and community volunteers to provide holiday gifts to more than 600 families, reaching approximately 3,000 people each year.",
+      "categories": [
+        "Community Service"
+      ],
+      "words": 52,
+      "seconds": 21,
+      "published": false
     }
   ]
 }
