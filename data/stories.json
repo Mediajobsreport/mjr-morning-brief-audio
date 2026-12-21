@@ -6173,6 +6173,18 @@
       "words": 60,
       "seconds": 24,
       "published": false
+    },
+    {
+      "id": "20261221-04",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T18:37:44.707Z",
+      "text": "CBS will air the 29th annual Family Film and TV Awards this Saturday at 8 p.m., hosted by Julie Chen Moonves. The ceremony will feature performances by Jordin Sparks, Debbie Gibson and Emily Ann Roberts, along with a special honor celebrating 25 years of The Amazing Race. The awards will air on CBS and Paramount Plus.",
+      "categories": [
+        "Television"
+      ],
+      "words": 57,
+      "seconds": 23,
+      "published": false
     }
   ]
 }
