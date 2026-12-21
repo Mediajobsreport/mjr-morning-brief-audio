@@ -6139,18 +6139,6 @@
       "published_at": "2026-12-21T09:00:32.390Z"
     },
     {
-      "id": "20261221-02",
-      "date": "2026-12-21",
-      "created_at": "2026-12-21T17:57:11.305Z",
-      "text": "The University of Florida's 2027 Orange and Blue Film Festival needs your help. Festival Director Bridget Grogan is calling on media professionals, alumni and community members to support the fourth annual event, scheduled for April ninth through eleventh. With startup funding expired, donations of money, time and industry expertise are needed to support the next generation of filmmakers. Even a five-dollar donation can make a difference. Read more at Media Jobs Report dot com.",
-      "categories": [
-        "Education"
-      ],
-      "words": 74,
-      "seconds": 30,
-      "published": false
-    },
-    {
       "id": "20261221-06",
       "date": "2026-12-21",
       "created_at": "2026-12-21T19:10:37.884Z",
@@ -6160,6 +6148,18 @@
       ],
       "words": 57,
       "seconds": 23,
+      "published": false
+    },
+    {
+      "id": "20261221-02",
+      "date": "2026-12-21",
+      "created_at": "2026-12-21T17:57:11.305Z",
+      "text": "The University of Florida's 2027 Orange and Blue Film Festival needs your help. Festival Director Bridget Grogan is calling on media professionals, alumni and community members to support the fourth annual event, scheduled for April ninth through eleventh. With startup funding expired, donations of money, time and industry expertise are needed to support the next generation of filmmakers. Even a five-dollar donation can make a difference. Read more at Media Jobs Report dot com.",
+      "categories": [
+        "Education"
+      ],
+      "words": 74,
+      "seconds": 30,
       "published": false
     },
     {
