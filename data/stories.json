@@ -6266,6 +6266,18 @@
       "words": 54,
       "seconds": 22,
       "published": false
+    },
+    {
+      "id": "20261222-03",
+      "date": "2026-12-22",
+      "created_at": "2026-12-22T18:36:18.825Z",
+      "text": "The FCC is considering a rule change that could give FM radio stations more flexibility in selecting broadcast tower locations. The proposal could help broadcasters reduce infrastructure costs, relocate transmitters and improve signal coverage while maintaining interference protections. Reply comments are due January 13th.",
+      "categories": [
+        "FCC"
+      ],
+      "words": 44,
+      "seconds": 18,
+      "published": false
     }
   ]
 }
