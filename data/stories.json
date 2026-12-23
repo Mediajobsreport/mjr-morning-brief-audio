@@ -6395,6 +6395,18 @@
       "words": 63,
       "seconds": 25,
       "published": false
+    },
+    {
+      "id": "20261223-05",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T18:56:02.318Z",
+      "text": "Nielsen reports broadcast television gained ground in ad-supported viewing during the third quarter of 2026, likely benefiting from FIFA World Cup coverage in July. Broadcast television increased its share to 26.9 percent, while cable television slipped to 24.9 percent. Streaming remained steady at 48.2 percent. Combined, broadcast and cable television accounted for 51.8 percent of ad-supported viewing, maintaining their lead over streaming. \nOverall, ad-supported television represented 70.9 percent of total television viewing during the quarter, down slightly from the previous quarter. Nielsen’s fourth-quarter report will be the first to fully incorporate its updated audience measurement methodology.",
+      "categories": [
+        "Ratings"
+      ],
+      "words": 101,
+      "seconds": 40,
+      "published": false
     }
   ]
 }
