@@ -6347,6 +6347,18 @@
       "seconds": 22,
       "published": true,
       "published_at": "2026-12-23T09:00:32.046Z"
+    },
+    {
+      "id": "20261223-01",
+      "date": "2026-12-23",
+      "created_at": "2026-12-23T18:13:12.673Z",
+      "text": "Connoisseur Media’s Chicago radio stations are celebrating their most successful Toys for Tots drive ever. FREE Country, 95 WIIL Rock, WLIP and TUDN collected hundreds of toys during a month-long campaign supported by Steinhafels and Nicor Gas. The drive featured five donation locations across Chicagoland and concluded December fourth with an all-day broadcast and collection event, assisted by U.S. Marines from Naval Station Great Lakes. The generosity of listeners and community partners helped make this year's campaign a record-setting success, bringing holiday cheer to children and families in need.",
+      "categories": [
+        "Community Service"
+      ],
+      "words": 90,
+      "seconds": 36,
+      "published": false
     }
   ]
 }
