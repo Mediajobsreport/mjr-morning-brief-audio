@@ -6523,18 +6523,6 @@
       "published": false
     },
     {
-      "id": "20261227-06",
-      "date": "2026-12-27",
-      "created_at": "2026-12-28T02:08:40.820Z",
-      "text": "Al Roker and Hoda Kotb will return to host NBC’s live coverage of the 138th Rose Parade on New Year’s Day, marking 100 years of Rose Parade coverage for the network. NBC began broadcasting the event on radio in 1927 and on television in 1954. This year’s parade in Pasadena, California, will feature 40 floral floats, 17 equestrian teams and 19 marching bands, along with a tribute to the legacy of Dolly Parton. The two-hour broadcast begins Friday at 11 a.m. Eastern on NBC and will also stream live on Peacock.",
-      "categories": [
-        "Television"
-      ],
-      "words": 92,
-      "seconds": 37,
-      "published": false
-    },
-    {
       "id": "20261227-04",
       "date": "2026-12-27",
       "created_at": "2026-12-28T01:52:21.895Z",
@@ -6544,6 +6532,18 @@
       ],
       "words": 77,
       "seconds": 31,
+      "published": false
+    },
+    {
+      "id": "20261227-06",
+      "date": "2026-12-27",
+      "created_at": "2026-12-28T02:08:40.820Z",
+      "text": "Al Roker and Hoda Kotb will return to host NBC’s live coverage of the 138th Rose Parade on New Year’s Day, marking 100 years of Rose Parade coverage for the network. NBC began broadcasting the event on radio in 1927 and on television in 1954. This year’s parade in Pasadena, California, will feature 40 floral floats, 17 equestrian teams and 19 marching bands, along with a tribute to the legacy of Dolly Parton. The two-hour broadcast begins Friday at 11 a.m. Eastern on NBC and will also stream live on Peacock.",
+      "categories": [
+        "Television"
+      ],
+      "words": 92,
+      "seconds": 37,
       "published": false
     },
     {
