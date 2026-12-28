@@ -6499,18 +6499,6 @@
       "published": false
     },
     {
-      "id": "20261227-01",
-      "date": "2026-12-27",
-      "created_at": "2026-12-28T01:36:05.853Z",
-      "text": "Pushkin Industries has named Reena Mehta its new Chief Executive Officer, effective January fourth. Mehta joins the independent podcast and audiobook producer from Audiochuck, where she served as Head of Revenue and Marketing. She previously held senior leadership positions at ABC News, HBO Max and Nickelodeon. Mehta brings extensive experience in content development, audience growth and revenue strategy to Pushkin, the company behind popular podcasts including Malcolm Gladwell’s Revisionist History and The Happiness Lab.",
-      "categories": [
-        "Podcasting"
-      ],
-      "words": 74,
-      "seconds": 30,
-      "published": false
-    },
-    {
       "id": "20261227-05",
       "date": "2026-12-27",
       "created_at": "2026-12-28T01:58:05.490Z",
@@ -6520,6 +6508,18 @@
       ],
       "words": 90,
       "seconds": 36,
+      "published": false
+    },
+    {
+      "id": "20261227-01",
+      "date": "2026-12-27",
+      "created_at": "2026-12-28T01:36:05.853Z",
+      "text": "Pushkin Industries has named Reena Mehta its new Chief Executive Officer, effective January fourth. Mehta joins the independent podcast and audiobook producer from Audiochuck, where she served as Head of Revenue and Marketing. She previously held senior leadership positions at ABC News, HBO Max and Nickelodeon. Mehta brings extensive experience in content development, audience growth and revenue strategy to Pushkin, the company behind popular podcasts including Malcolm Gladwell’s Revisionist History and The Happiness Lab.",
+      "categories": [
+        "Podcasting"
+      ],
+      "words": 74,
+      "seconds": 30,
       "published": false
     },
     {
