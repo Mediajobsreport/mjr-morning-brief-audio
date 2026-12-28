@@ -6577,6 +6577,18 @@
       "seconds": 70,
       "published": true,
       "published_at": "2026-12-28T09:00:32.429Z"
+    },
+    {
+      "id": "20261228-01",
+      "date": "2026-12-28",
+      "created_at": "2026-12-28T16:29:07.054Z",
+      "text": "CBS is expanding its New Year’s Eve celebration through a new partnership with SiriusXM. New Year’s Eve Live: Nashville’s Big Bash will air Thursday night on CBS and Paramount Plus, with an exclusive, commercial-free audio simulcast on SiriusXM’s The Highway, Channel 56. Hosted by Little Big Town, the nearly five-hour celebration will feature more than 30 performers and special guests, including Blake Shelton, Keith Urban, Miranda Lambert, Brad Paisley and Darius Rucker. The special begins at 8 p.m. Eastern and will feature two midnight celebrations, with the Times Square Ball Drop and Nashville’s signature Music Note Drop. The partnership brings the celebration to audiences nationwide across broadcast television, streaming and satellite radio.",
+      "categories": [
+        "Other"
+      ],
+      "words": 113,
+      "seconds": 45,
+      "published": false
     }
   ]
 }
