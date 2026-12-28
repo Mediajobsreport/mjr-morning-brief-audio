@@ -6523,18 +6523,6 @@
       "published": false
     },
     {
-      "id": "20261227-05",
-      "date": "2026-12-27",
-      "created_at": "2026-12-28T01:58:05.490Z",
-      "text": "Univision is getting ready to ring in 2027 with four live New Year’s Eve celebrations this Thursday. The special, “Feliz 2027,” will feature live broadcasts from New York’s Times Square, Miami’s Bayfront Park, Disneyland in California and San Germán, Puerto Rico. Musical performances will include Thalia, Sean Paul, Chiquis, Olga Tañón and others. Coverage begins at 7 p.m. Eastern across Univision, Galavisión, Univision Puerto Rico and ViX. The network will continue its holiday programming Friday morning with live coverage of the Rose Parade from Pasadena, California.",
-      "categories": [
-        "Television"
-      ],
-      "words": 90,
-      "seconds": 36,
-      "published": false
-    },
-    {
       "id": "20261227-06",
       "date": "2026-12-27",
       "created_at": "2026-12-28T02:08:40.820Z",
@@ -6544,6 +6532,18 @@
       ],
       "words": 92,
       "seconds": 37,
+      "published": false
+    },
+    {
+      "id": "20261227-05",
+      "date": "2026-12-27",
+      "created_at": "2026-12-28T01:58:05.490Z",
+      "text": "Univision is getting ready to ring in 2027 with four live New Year’s Eve celebrations this Thursday. The special, “Feliz 2027,” will feature live broadcasts from New York’s Times Square, Miami’s Bayfront Park, Disneyland in California and San Germán, Puerto Rico. Musical performances will include Thalia, Sean Paul, Chiquis, Olga Tañón and others. Coverage begins at 7 p.m. Eastern across Univision, Galavisión, Univision Puerto Rico and ViX. The network will continue its holiday programming Friday morning with live coverage of the Rose Parade from Pasadena, California.",
+      "categories": [
+        "Television"
+      ],
+      "words": 90,
+      "seconds": 36,
       "published": false
     },
     {
