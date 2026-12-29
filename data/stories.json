@@ -6727,6 +6727,18 @@
       "words": 74,
       "seconds": 30,
       "published": false
+    },
+    {
+      "id": "20261229-07",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T18:57:46.216Z",
+      "text": "Here are today's Featured Jobs from Media Jobs Report. NPR is hiring a Senior Producer for its evening newscasts in Washington, D.C. The New York Times is seeking a Director of Media Relations and Communications, with the position based in New York City, Washington, D.C., San Francisco or Los Angeles. And Nexstar Media Group is looking for an I.T. Systems and Network Engineer to support television broadcast operations. All three positions are full-time opportunities.",
+      "categories": [
+        "Featured Jobs"
+      ],
+      "words": 77,
+      "seconds": 31,
+      "published": false
     }
   ]
 }
