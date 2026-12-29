@@ -6657,6 +6657,18 @@
       "published_at": "2026-12-29T09:00:32.511Z"
     },
     {
+      "id": "20261229-04",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T16:03:05.183Z",
+      "text": "New research from S-S-R-S finds January is typically the most popular month for watching live sports in the United States. According to its latest Sports Poll, 49 percent of sports fans reported watching live sports in the previous week during January, followed by 48 percent in both October and November. Viewing drops to 38 percent in March, June and August before rebounding in September with the return of football. Researchers attribute January’s peak to postseason football, overlapping basketball and hockey seasons, colder weather and fewer distractions following the holidays. The findings are based on nearly five years of data, with S-S-R-S surveying more than 24,000 Americans annually.",
+      "categories": [
+        "Research"
+      ],
+      "words": 108,
+      "seconds": 43,
+      "published": false
+    },
+    {
       "id": "20261229-01",
       "date": "2026-12-29",
       "created_at": "2026-12-29T14:57:10.646Z",
@@ -6690,18 +6702,6 @@
       ],
       "words": 92,
       "seconds": 37,
-      "published": false
-    },
-    {
-      "id": "20261229-04",
-      "date": "2026-12-29",
-      "created_at": "2026-12-29T16:03:05.183Z",
-      "text": "New research from S-S-R-S finds January is typically the most popular month for watching live sports in the United States. According to its latest Sports Poll, 49 percent of sports fans reported watching live sports in the previous week during January, followed by 48 percent in both October and November. Viewing drops to 38 percent in March, June and August before rebounding in September with the return of football. Researchers attribute January’s peak to postseason football, overlapping basketball and hockey seasons, colder weather and fewer distractions following the holidays. The findings are based on nearly five years of data, with S-S-R-S surveying more than 24,000 Americans annually.",
-      "categories": [
-        "Research"
-      ],
-      "words": 108,
-      "seconds": 43,
       "published": false
     },
     {
