@@ -6579,18 +6579,6 @@
       "published_at": "2026-12-28T09:00:32.429Z"
     },
     {
-      "id": "20261228-05",
-      "date": "2026-12-28",
-      "created_at": "2026-12-29T00:33:43.604Z",
-      "text": "Veteran New York City radio journalist Ann Tripp has retired from 107.5 WBLS, wrapping up a broadcasting career spanning nearly 50 years. Tripp began broadcasting at age 14 and went on to work at several prominent New York radio stations, including W-H-N, K-Rock and 98.7 Kiss FM, where she co-hosted the Isaac Hayes and Friends Morning Show. She later became News Director at WBLS and delivered news updates during the Steve Harvey Morning Show. Harvey paid tribute to Tripp on Christmas Eve, recognizing her decades of dedication to broadcasting. A successor has not been announced.",
-      "categories": [
-        "Radio"
-      ],
-      "words": 97,
-      "seconds": 39,
-      "published": false
-    },
-    {
       "id": "20261228-04",
       "date": "2026-12-28",
       "created_at": "2026-12-29T00:33:02.222Z",
@@ -6600,6 +6588,18 @@
       ],
       "words": 83,
       "seconds": 33,
+      "published": false
+    },
+    {
+      "id": "20261228-05",
+      "date": "2026-12-28",
+      "created_at": "2026-12-29T00:33:43.604Z",
+      "text": "Veteran New York City radio journalist Ann Tripp has retired from 107.5 WBLS, wrapping up a broadcasting career spanning nearly 50 years. Tripp began broadcasting at age 14 and went on to work at several prominent New York radio stations, including W-H-N, K-Rock and 98.7 Kiss FM, where she co-hosted the Isaac Hayes and Friends Morning Show. She later became News Director at WBLS and delivered news updates during the Steve Harvey Morning Show. Harvey paid tribute to Tripp on Christmas Eve, recognizing her decades of dedication to broadcasting. A successor has not been announced.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 97,
+      "seconds": 39,
       "published": false
     },
     {
