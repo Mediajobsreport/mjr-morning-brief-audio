@@ -6657,18 +6657,6 @@
       "published_at": "2026-12-29T09:00:32.511Z"
     },
     {
-      "id": "20261229-08",
-      "date": "2026-12-29",
-      "created_at": "2026-12-29T21:48:56.230Z",
-      "text": "Cumulus Media and Westwood One have named Justin Franiak the new host of the nationally syndicated country radio program, Country Nights Live. \nFraniak took over Monday, December 28th, succeeding Bev Rainey, who had hosted the show since its launch in December 2024. Franiak previously hosted Westwood One’s The Overnight Ride and has held on-air positions in Philadelphia, Wilmington, Santa Rosa and Binghamton. Originating from Nashville, Country Nights Live airs seven nights a week from 7 p.m. to midnight Eastern, featuring country music, artist news, entertainment updates and listener interaction.",
-      "categories": [
-        "Radio"
-      ],
-      "words": 90,
-      "seconds": 36,
-      "published": false
-    },
-    {
       "id": "20261229-06",
       "date": "2026-12-29",
       "created_at": "2026-12-29T16:27:58.477Z",
@@ -6678,6 +6666,18 @@
       ],
       "words": 83,
       "seconds": 33,
+      "published": false
+    },
+    {
+      "id": "20261229-08",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T21:48:56.230Z",
+      "text": "Cumulus Media and Westwood One have named Justin Franiak the new host of the nationally syndicated country radio program, Country Nights Live. \nFraniak took over Monday, December 28th, succeeding Bev Rainey, who had hosted the show since its launch in December 2024. Franiak previously hosted Westwood One’s The Overnight Ride and has held on-air positions in Philadelphia, Wilmington, Santa Rosa and Binghamton. Originating from Nashville, Country Nights Live airs seven nights a week from 7 p.m. to midnight Eastern, featuring country music, artist news, entertainment updates and listener interaction.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 90,
+      "seconds": 36,
       "published": false
     },
     {
