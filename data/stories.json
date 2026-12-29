@@ -6681,18 +6681,6 @@
       "published": false
     },
     {
-      "id": "20261229-02",
-      "date": "2026-12-29",
-      "created_at": "2026-12-29T15:08:18.772Z",
-      "text": "Veteran television communications executive Jim Weiss is retiring from the E. W. Scripps Company at the end of the year after nearly four decades in the industry. Weiss most recently oversaw public relations for Scripps Sports and Scripps Networks. Throughout his career, he helped build and promote some of television’s most recognizable brands, including CNN, AMC, Cartoon Network, Turner Classic Movies, Bounce and Court TV. The award-winning communications executive plans to remain active in the media industry through consulting projects. Scripps has not announced a successor.",
-      "categories": [
-        "Television"
-      ],
-      "words": 86,
-      "seconds": 34,
-      "published": false
-    },
-    {
       "id": "20261229-03",
       "date": "2026-12-29",
       "created_at": "2026-12-29T15:22:51.377Z",
@@ -6702,6 +6690,18 @@
       ],
       "words": 92,
       "seconds": 37,
+      "published": false
+    },
+    {
+      "id": "20261229-02",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:08:18.772Z",
+      "text": "Veteran television communications executive Jim Weiss is retiring from the E. W. Scripps Company at the end of the year after nearly four decades in the industry. Weiss most recently oversaw public relations for Scripps Sports and Scripps Networks. Throughout his career, he helped build and promote some of television’s most recognizable brands, including CNN, AMC, Cartoon Network, Turner Classic Movies, Bounce and Court TV. The award-winning communications executive plans to remain active in the media industry through consulting projects. Scripps has not announced a successor.",
+      "categories": [
+        "Television"
+      ],
+      "words": 86,
+      "seconds": 34,
       "published": false
     },
     {
