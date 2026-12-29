@@ -6657,18 +6657,6 @@
       "published_at": "2026-12-29T09:00:32.511Z"
     },
     {
-      "id": "20261229-06",
-      "date": "2026-12-29",
-      "created_at": "2026-12-29T16:27:58.477Z",
-      "text": "CBS-owned W-C-C-O in Minneapolis has announced nine additional on-air departures heading into 2027. Those leaving include Susan-Elizabeth Littlefield, Jennifer Mayerle, Jeff Wagner, Joseph Dames, Adam Del Rosso, Marielle Mohs, Shayla Reaves, Adam Duxter and Ashley Grams. The departures span the station's news, weather and sports departments and follow previously announced exits involving longtime anchors Amelia Santaniello and Frank Vascellaro and meteorologist Mike Augustyniak. That brings the total number of announced on-air departures to 12. W-C-C-O has not announced plans for filling the positions.",
-      "categories": [
-        "Television"
-      ],
-      "words": 83,
-      "seconds": 33,
-      "published": false
-    },
-    {
       "id": "20261229-04",
       "date": "2026-12-29",
       "created_at": "2026-12-29T16:03:05.183Z",
@@ -6678,6 +6666,18 @@
       ],
       "words": 108,
       "seconds": 43,
+      "published": false
+    },
+    {
+      "id": "20261229-06",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T16:27:58.477Z",
+      "text": "CBS-owned W-C-C-O in Minneapolis has announced nine additional on-air departures heading into 2027. Those leaving include Susan-Elizabeth Littlefield, Jennifer Mayerle, Jeff Wagner, Joseph Dames, Adam Del Rosso, Marielle Mohs, Shayla Reaves, Adam Duxter and Ashley Grams. The departures span the station's news, weather and sports departments and follow previously announced exits involving longtime anchors Amelia Santaniello and Frank Vascellaro and meteorologist Mike Augustyniak. That brings the total number of announced on-air departures to 12. W-C-C-O has not announced plans for filling the positions.",
+      "categories": [
+        "Television"
+      ],
+      "words": 83,
+      "seconds": 33,
       "published": false
     },
     {
