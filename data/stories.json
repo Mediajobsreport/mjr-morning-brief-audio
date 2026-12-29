@@ -6693,18 +6693,6 @@
       "published": false
     },
     {
-      "id": "20261229-03",
-      "date": "2026-12-29",
-      "created_at": "2026-12-29T15:22:51.377Z",
-      "text": "Chris Michaels is returning to Free Talk 930 W-F-M-D in Frederick, Maryland, as Program Director and Morning Show Co-Host. Michaels will join Tim May for the new Free Talk Wake Up Call, airing weekdays from 6 to 9 a.m., beginning January 4th. In announcing his return on Facebook, Michaels also paid tribute to longtime W-F-M-D personality Bob Miller, with whom he previously worked for three years. Michaels returns as the station celebrates its 90th year of broadcasting, with the new morning show focusing on local news, community issues, entertainment and conversation.",
-      "categories": [
-        "Radio"
-      ],
-      "words": 92,
-      "seconds": 37,
-      "published": false
-    },
-    {
       "id": "20261229-02",
       "date": "2026-12-29",
       "created_at": "2026-12-29T15:08:18.772Z",
@@ -6714,6 +6702,18 @@
       ],
       "words": 86,
       "seconds": 34,
+      "published": false
+    },
+    {
+      "id": "20261229-03",
+      "date": "2026-12-29",
+      "created_at": "2026-12-29T15:22:51.377Z",
+      "text": "Chris Michaels is returning to Free Talk 930 W-F-M-D in Frederick, Maryland, as Program Director and Morning Show Co-Host. Michaels will join Tim May for the new Free Talk Wake Up Call, airing weekdays from 6 to 9 a.m., beginning January 4th. In announcing his return on Facebook, Michaels also paid tribute to longtime W-F-M-D personality Bob Miller, with whom he previously worked for three years. Michaels returns as the station celebrates its 90th year of broadcasting, with the new morning show focusing on local news, community issues, entertainment and conversation.",
+      "categories": [
+        "Radio"
+      ],
+      "words": 92,
+      "seconds": 37,
       "published": false
     },
     {
