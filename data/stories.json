@@ -6809,18 +6809,6 @@
       "published": false
     },
     {
-      "id": "20261230-02",
-      "date": "2026-12-30",
-      "created_at": "2026-12-30T18:27:29.528Z",
-      "text": "Broadcast Electronics has expanded its AM transmitter lineup with the introduction of the AMX 10 D, a new 10-kilowatt transmitter supporting analog and digital radio broadcasting. The Quincy, Illinois-based manufacturer says the new model is 62 percent smaller and 68 percent lighter than its leading competitor. It also supports single-phase and three-phase electrical service. Using silicon carbide technology, the transmitter delivers a reported 86 percent efficiency rating, with potential annual operating savings of approximately 23 thousand dollars compared with certain older transmitters. The new model expands the company's AMX platform to power levels ranging from 10 watts to 10.5 kilowatts.",
-      "categories": [
-        "Technology"
-      ],
-      "words": 101,
-      "seconds": 40,
-      "published": false
-    },
-    {
       "id": "20261230-04",
       "date": "2026-12-30",
       "created_at": "2026-12-30T19:03:36.520Z",
@@ -6830,6 +6818,18 @@
       ],
       "words": 120,
       "seconds": 48,
+      "published": false
+    },
+    {
+      "id": "20261230-02",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T18:27:29.528Z",
+      "text": "Broadcast Electronics has expanded its AM transmitter lineup with the introduction of the AMX 10 D, a new 10-kilowatt transmitter supporting analog and digital radio broadcasting. The Quincy, Illinois-based manufacturer says the new model is 62 percent smaller and 68 percent lighter than its leading competitor. It also supports single-phase and three-phase electrical service. Using silicon carbide technology, the transmitter delivers a reported 86 percent efficiency rating, with potential annual operating savings of approximately 23 thousand dollars compared with certain older transmitters. The new model expands the company's AMX platform to power levels ranging from 10 watts to 10.5 kilowatts.",
+      "categories": [
+        "Technology"
+      ],
+      "words": 101,
+      "seconds": 40,
       "published": false
     },
     {
