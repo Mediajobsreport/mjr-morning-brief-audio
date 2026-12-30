@@ -6759,6 +6759,18 @@
       "seconds": 31,
       "published": true,
       "published_at": "2026-12-30T09:00:32.145Z"
+    },
+    {
+      "id": "20261230-01",
+      "date": "2026-12-30",
+      "created_at": "2026-12-30T18:26:24.856Z",
+      "text": "The New York State Broadcasters Association has opened applications for its 2027 Rising Leaders Fellowship. The professional development program is designed for broadcast department heads preparing to advance into station, regional or executive leadership roles. Participants will receive executive coaching, hands-on training and opportunities to learn from accomplished broadcast industry leaders. The fellowship is part of the association’s Next Future Forward initiative. Learn more at Media Jobs Report dot com.",
+      "categories": [
+        "Other"
+      ],
+      "words": 70,
+      "seconds": 28,
+      "published": false
     }
   ]
 }
